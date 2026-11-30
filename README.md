@@ -8,6 +8,8 @@ Official Homebrew Tap for [Prism](https://prismlink.cc/) — a native macOS brow
 brew install --cask --no-quarantine halewwang/tap/prism
 ```
 
+> **Note on Homebrew 7+ third-party taps**: If Homebrew asks to trust the tap before loading the cask, run `brew trust halewwang/tap` once and repeat the install command.
+>
 > **Note on ad hoc signing**: Prism Public Test is currently ad hoc signed and not yet Apple notarized. Passing `--no-quarantine` bypasses the first-open Gatekeeper prompt. If you installed without `--no-quarantine`, you can either approve Prism in **System Settings → Privacy & Security → Open Anyway**, or run:
 >
 > ```bash

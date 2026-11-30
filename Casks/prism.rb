@@ -2,8 +2,7 @@ cask "prism" do
   version "1.15.12"
   sha256 "8a90cb98240670d238235cf9641cff52626f872214ea3744caf68e56d502c8b8"
 
-  url "https://github.com/Halewwang/Prism/releases/download/v#{version}/Prism-#{version}-universal-test.dmg",
-      verified: "github.com/Halewwang/Prism/"
+  url "https://github.com/Halewwang/Prism/releases/download/v#{version}/Prism-#{version}-universal-test.dmg"
   name "Prism"
   desc "Native macOS browser router with URL rules, source-app routing, and link preview"
   homepage "https://prismlink.cc/"
@@ -25,7 +24,7 @@ cask "prism" do
     end
   end
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Prism.app"
 
