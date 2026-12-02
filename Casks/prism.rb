@@ -1,6 +1,6 @@
 cask "prism" do
-  version "1.15.13"
-  sha256 "5d0f818fc0662ef81a2d2bfd3ce8ec11d72f185e5dd3d7a181db5159205976c9"
+  version "1.15.14"
+  sha256 "da96a2db676256b127ac9b4d26d879afc6973bcacd9daee453ad57b010654092"
 
   url "https://github.com/Halewwang/Prism/releases/download/v#{version}/Prism-#{version}-universal-test.dmg"
   name "Prism"
